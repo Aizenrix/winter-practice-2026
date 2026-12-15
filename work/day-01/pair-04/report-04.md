@@ -10,4 +10,4 @@
 
 Vercel открыл страницу входа. Production URL и ссылки Telegram/VK на опубликованный домен пока отсутствуют. На проверенной локальной версии Google Tag не установлен. Сбор `page_view` и число пользователей в Realtime не проверены.
 
-Для полной проверки понадобятся снимки `01-vercel-deployment.png`, `02-site-production.png`, `03-ga4-stream.png`, `04-google-tag-code.png`, `05-ga4-realtime-user.png` и `06-ga4-page-view.png`. Приложенные снимки подтверждают только локальную навигацию.
+Для полной проверки понадобятся снимки `01-vercel-deployment.png`, `02-site-production.png`, `03-ga4-stream.png`, `04-google-tag-code.png`, `05-ga4-realtime-user.png` и `06-ga4-page-view.png`. Приложены снимки локальной навигации и [подготовленных настроек Winter Post](screens/ga4-settings-draft.jpg).
