@@ -8,7 +8,7 @@
 
 | Что | Ссылка |
 |---|---|
-| Репозиторий проекта | [GA4 Analytics Lab](https://github.com/Aizenrix/ga4-analytics-lab) |
+| Репозиторий проекта | [GA4 Analytics Lab](https://github.com/Aizenrix/ga4-analytics-lab / https://github.com/Aizenrix/winter-practice-2026) |
 | Сайт на Vercel | [Открыть сайт](https://ga4-analytics-lab-nine.vercel.app/) |
 | Описание работы `docs/opisanie.md` | [Описание и скриншоты](https://github.com/Aizenrix/ga4-analytics-lab/blob/main/docs/opisanie.md) |
 | Презентация `presentation/zashchita.pdf` | [PDF с ФИО для сдачи](zashchita.pdf) · [PDF в репозитории](https://github.com/Aizenrix/ga4-analytics-lab/blob/main/presentation/zashchita.pdf) |
